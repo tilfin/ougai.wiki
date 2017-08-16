@@ -1,4 +1,3 @@
-# Customize Sidekiq logger
 - Add Sidekiq context to logs
 - Replace error handler with a custom handler that combines default 3 logs into 1 log.
 

@@ -29,6 +29,8 @@ end
 
 ### An example how to use
 
+a fluentd listening localhost:24224 with following configuration.
+
 #### fluentd.conf
 
 ```

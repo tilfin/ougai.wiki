@@ -45,6 +45,9 @@ a fluentd listening localhost:24224 with following configuration.
 
 #### Run code
 
+* Define the tag in `with_fields`.
+* Bunyan formatter is disabled to dump log as JSON.
+
 ```ruby
 logger = Ougai::Logger.new(FluentLoggerDevice.new)
 logger.with_fields = { tag: 'app.worker' }
@@ -66,7 +69,12 @@ logger.close
 #### Output result
 
 ```
-2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":{"first":"Taro","family":"Suzuki"},"hostname":"mint","pid":34317,"level":30,"v":0,"age":15,"height":"170cm","msg":"User Info"}
-2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":"fluent_test","hostname":"mint","pid":34317,"level":50,"v":0,"msg":"Failed to register a user.","err":{"name":"RuntimeError","message":"DB Error","stack":"fluent_test.rb:34:in `<main>'"}}
-2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":"fluent_test","hostname":"mint","pid":34317,"level":40,"v":0,"msg":"Ignored error"}
+2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":{"first":"Taro","family":"Suzuki"},
+"hostname":"mint","pid":34317,"level":30,"v":0,"age":15,
+"height":"170cm","msg":"User Info"}
+2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":"fluent_test","hostname":"mint",
+"pid":34317,"level":50,"v":0,"msg":"Failed to register a user.",
+"err":{"name":"RuntimeError","message":"DB Error","stack":"fluent_test.rb:34:in `<main>'"}}
+2017-08-18 01:13:03.000000000 +0900 app.worker: {"name":"fluent_test","hostname":"mint",
+"pid":34317,"level":40,"v":0,"msg":"Ignored error"}
 ```

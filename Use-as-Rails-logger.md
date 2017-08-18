@@ -68,3 +68,41 @@ Rails.application.configure do
   end
 end
 ```
+
+## Output example on development
+
+If you modify `application_controller.rb` as
+
+```ruby
+class ApplicationController < ActionController::Base
+  protect_from_forgery with: :exception
+
+  def hello
+    logger.debug 'Call action', somefield: 'somevalue'
+    render plain: 'Hello!'
+  end
+end
+```
+
+logger outputs following:
+
+```
+[2016-11-03T15:11:24.847+09:00] DEBUG: Call action
+{
+    :somefield => "somevalue"
+}
+[2016-11-03T15:11:24.872+09:00] INFO: Request
+{
+    :request => {
+            :method => "GET",
+              :path => "/",
+            :format => :html,
+        :controller => "ApplicationController",
+            :action => "hello",
+            :status => 200,
+          :duration => 30.14,
+              :view => 3.35,
+                :db => 0.0
+    }
+}
+```

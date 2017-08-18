@@ -24,4 +24,4 @@ end
 
 ## Result on Logentries Web Console
 
-![LogentriesWebResult](wiki/images/ougai_le_example.png)
+![LogentriesWebResult](wiki/images/le_example.png)

@@ -1,5 +1,5 @@
 - Use `gem 'le'`
-- Use Le::Host directly, not `Le`
+- Use `Le::Host` directly, not `Le`
 
 ## An example
 

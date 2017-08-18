@@ -27,4 +27,4 @@ end
 
 ## Result on Logentries Web Console
 
-![LogentriesWebResult](wiki/images/ougai_logentries.png)
+![LogentriesWebResult](https://raw.githubusercontent.com/wiki/tilfin/ougai/images/ougai_logentries.png)

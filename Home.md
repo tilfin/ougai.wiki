@@ -1,5 +1,6 @@
-How to use ougai with famous products and libraries
+## How to use with famous products, services and libraries
 
-- [[Use as Rails logger]]
+- [[Use as Rails logger]] and apply the request with [Lograge](https://github.com/roidrage/lograge)
 - [[Customize Sidekiq logger]]
 - [[Forward logs to Fluentd]]
+- [[Forward logs to Logentries]]

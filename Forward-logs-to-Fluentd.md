@@ -1,4 +1,4 @@
-### Define a LogDevice which wraps fluent-logger
+### Define a LogDevice which wraps FluentLogger
 
 ```ruby
 require 'rubygems'
@@ -27,9 +27,12 @@ class FluentLoggerDevice
 end
 ```
 
+* `write` method needs to receive a *Hash* because `FlentLogger` serializes it as MessagePack.
+* Extracting `tag` and `time` from a *Hash*, they are passed to the arguments of `FlentLogger#post_with_time` method.
+
 ### An example how to use
 
-a fluentd listening localhost:24224 with following configuration.
+Run a fluentd listening localhost:24224 with following configuration.
 
 #### fluentd.conf
 
@@ -45,8 +48,8 @@ a fluentd listening localhost:24224 with following configuration.
 
 #### Run code
 
-* Define the tag in `with_fields`.
-* Bunyan formatter is disabled to dump log as JSON.
+* Define the tag for fluentd in `with_fields`.
+* Bunyan formatter is disabled to dump logs as *JSON* by `jsonize = false`. The logs are passed to a fluentd client as they are *Hash* with that.
 
 ```ruby
 logger = Ougai::Logger.new(FluentLoggerDevice.new)

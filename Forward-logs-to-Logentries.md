@@ -1,3 +1,4 @@
+## An example
 
 ```ruby
 require 'rubygems'
@@ -21,3 +22,6 @@ end
 #logger.close # relying on at_exit handler for shutdown, do not close
 ```
 
+## Result on Logentries Web Console
+
+![LogentriesWebResult](wiki/images/ougai_le_example.png)

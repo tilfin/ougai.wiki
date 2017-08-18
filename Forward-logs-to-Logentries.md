@@ -1,3 +1,6 @@
+- Use `gem 'le'`
+- Use Le::Host directly, not `Le`
+
 ## An example
 
 ```ruby
@@ -24,4 +27,4 @@ end
 
 ## Result on Logentries Web Console
 
-![LogentriesWebResult](wiki/images/le_example.png)
+![LogentriesWebResult](wiki/images/ougai_logentries_example.png)

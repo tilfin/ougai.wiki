@@ -1,4 +1,4 @@
-ServerEngine is the daemon engine of fluentd.
+[ServerEngine](https://github.com/treasure-data/serverengine) is the daemon engine of fluentd.
 
 * Defining a custom logger adapts `Ougai::Logger` as `ServerEngine::DaemonLogger`
 * A child logger is useful to output with worker id.

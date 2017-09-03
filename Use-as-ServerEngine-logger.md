@@ -1,3 +1,8 @@
+ServerEngine is the daemon engine of fluentd.
+
+* Defining a custom logger adapts `Ougai::Logger` as `ServerEngine::DaemonLogger`
+* A child logger is useful to output with worker id.
+
 ```ruby
 require 'rubygems'
 require 'serverengine'

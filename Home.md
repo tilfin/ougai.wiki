@@ -4,3 +4,4 @@
 - [[Customize Sidekiq logger]]
 - [[Forward logs to Fluentd]]
 - [[Forward logs to Logentries]]
+- [[Use as ServerEngine logger]]

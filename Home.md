@@ -5,3 +5,4 @@
 - [[Forward logs to Fluentd]]
 - [[Forward logs to Logentries]]
 - [[Use as ServerEngine logger]]
+- [[Forward logs to Loggly]]

@@ -1,4 +1,4 @@
-- Use `gem 'le'`
+- Use `gem 'le'` [Logging to Logentries in Ruby](https://github.com/rapid7/le_ruby)
 - Use `Le::Host` directly, not `Le`
 
 ## An example

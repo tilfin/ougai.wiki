@@ -6,3 +6,4 @@
 - [[Forward logs to Logentries]]
 - [[Use as ServerEngine logger]]
 - [[Forward logs to Loggly]]
+- [[Use as Rack logger]]

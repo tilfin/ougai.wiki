@@ -106,3 +106,24 @@ logger outputs following:
     }
 }
 ```
+
+## With ActiveSupport::TaggedLogging
+
+Apply the monkey patch as below and embed the tags as a field on output
+
+```ruby
+Rails.application.configure do
+  ...
+
+  module ActiveSupport::TaggedLogging::Formatter
+    def call(severity, time, progname, data)
+      data = { msg: data.to_s } unless data.is_a?(Hash)
+      tags = current_tags
+      data[:tags] = tags if tags.present?
+      _call(severity, time, progname, data)
+    end
+  end
+
+  config.logger = ActiveSupport::TaggedLogging.new(YourApp::Logger.new(STDOUT))
+end
+```

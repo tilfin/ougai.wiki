@@ -7,7 +7,7 @@ A custom logger includes LoggerSilence because Rails logger must support `silenc
 module YourApp
   class Logger < Ougai::Logger
     include ActiveSupport::LoggerThreadSafeLevel
-    include LoggerSilence
+    include ActiveSupport::LoggerSilence
 
     def initialize(*args)
       super
